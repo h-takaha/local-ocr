@@ -1,0 +1,26 @@
+ezonova Personal Use License 1.0
+
+Copyright (c) 2026 h-takaha (ezonova)
+
+1. 個人が、学習・趣味・個人的な研究など業務以外の目的で、このソフトウェアを
+   無料で使用し、自分で使うために複製・改変することを許可します。
+2. 次の利用には、事前に作者の許可が必要です。
+   - 法人・団体での利用、個人であっても事業・業務を目的とした利用
+   - 再配布、改変版の公開、他の製品・サービス・Web サイトへの組み込み
+   - 販売、貸与、有償での提供、第三者向けサービスとしての提供
+3. このソフトウェアは現状のまま提供され、明示・黙示を問わず保証はありません。
+   法令で認められる範囲で、作者は利用によって生じた損害の責任を負いません。
+4. 同梱または参照する第三者のソフトウェア・データ・素材には、それぞれの
+   ライセンスや利用条件が適用され、このライセンスの対象外です。
+
+対象外のもの（第4項）:
+- OCR に使う Ollama と、利用者が自分で取得するモデル。モデルの利用条件は各配布元に従います。
+
+お問い合わせ: ezonova.lab@gmail.com
+
+---
+
+English summary: Free for personal, non-commercial use only. Any business or
+organizational use, redistribution, publication of modified versions,
+integration into other products or services, or sale requires prior
+permission from the author. Provided "AS IS" without warranty.
