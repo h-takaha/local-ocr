@@ -155,3 +155,7 @@ node --env-file=.env server.mjs doctor --json
 ```
 
 構成と判断理由は [DESIGN.md](DESIGN.md)、既知の課題・検証境界は [CONTEXT.md](CONTEXT.md) にあります。
+
+## ライセンス
+
+個人の学習・趣味など業務以外の目的に限り、無料で使えます（ezonova Personal Use License 1.0、[LICENSE](LICENSE)）。業務での利用、再配布、改変版の公開、他の製品・サービスへの組み込み、販売には事前の許可が必要です。Ollama とモデルはこのライセンスの対象外で、各配布元の条件に従います。お問い合わせは ezonova.lab@gmail.com へ。
